@@ -4,5 +4,3 @@ This project analyzes **half a million retail sales transactions** to uncover bu
 The dataset is sourced from the [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/352/online+retail).  
 
 ---
-
-## 📂 Project Structure
